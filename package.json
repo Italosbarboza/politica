@@ -1,0 +1,25 @@
+{
+  "name": "faf-legal",
+  "version": "1.0.0",
+  "description": "Documentos legais e políticas do FAF (Política de Privacidade, Termos de Uso, etc)",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "prettier": "^3.1.0"
+  },
+  "keywords": [
+    "legal",
+    "privacy-policy",
+    "terms-of-service",
+    "lgpd"
+  ],
+  "author": "F A F dos Santos LTDA",
+  "license": "UNLICENSED"
+}
